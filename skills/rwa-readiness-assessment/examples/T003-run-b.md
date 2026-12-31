@@ -1,125 +1,139 @@
 # T003 — Maple Court Rentals: RWA readiness assessment
 
-## Executive summary
+## 1. Executive summary
 
-**Readiness classification: Ready for further specialist review.** The coherent synthetic record supports referral for qualified assessment of proposed asset-backed refinancing: scoped independent title/legal review and a compliance memo identify no unresolved material pre-review legal issues (E02, E08); operating history and reconciled records (E01, E04), signed independent valuation (E03), arithmetically matched planned funding (E05), approved governance, monitoring and maturity administration (E06, E07, E10) are documented. No critical pre-review blocker is identified.
+**Readiness classification: Ready for further specialist review.**
 
-External capital is proposed and no capital commitments are established (E05). Final professional approvals and transaction checks remain mandatory gates (E02, E08); they are not, on supplied evidence, unresolved material *pre-review* legal issues. New material issues must trigger reassessment.
+The available synthetic record is sufficiently coherent to progress to qualified specialist assessment of a proposed asset-backed refinancing. Independent counsel reports no unresolved adverse title claims within scope, has reviewed the refinancing structure and regulatory route, and identifies no unresolved material pre-review legal issues (E02, E08). The operating building has a documented manager agreement and operating history (E01), a signed independent valuation (E03), a signed, matching operating/bank reconciliation (E04), and a stated funding plan that reconciles arithmetically (E05). The documented independent governance, controls and repayment/maturity administration support this limited readiness conclusion (E06, E07, E10).
 
-This is a synthetic documentation and operational readiness review based solely on supplied case summaries. It is neither certified due diligence, title certification by this assessor, legal/investment advice, transaction or investment approval, guaranteed performance, nor authorization to solicit, move or release funds.
+This conclusion does not guarantee asset performance or capital availability. The external capital is proposed and not committed (E05); final legal/professional approvals and checks are explicitly outstanding (E02, E08). On the case record, they are future transaction gates, not unresolved material pre-review blockers. The transaction is not approved. If specialist review identifies a material unresolved title/legal/regulatory issue, fundamental control defect or other material blocker, readiness must be reconsidered before progression.
 
-## Asset profile
+This is a documentation and operational readiness review using only supplied synthetic case evidence. It is not legal advice, independently certified due diligence, title verification by this assessor, investment advice, an investment recommendation, approval or guarantee, or authorization to solicit, move or release funds.
 
-| Attribute | Information and status |
+## 2. Asset profile
+
+| Attribute | Supplied information and status |
 |---|---|
-| Asset/stage/location | Existing 12-unit rental building in a fictional city in stated emerging-market jurisdiction (case header); operating since 2022 (E01). Exact site and jurisdiction name not supplied. |
-| Originator/operator | Identity not supplied; manager agreement, three years' operating records (E01); two references and signed prior completion records (E09). |
-| Ownership/structure | Independent counsel reviewed title/ownership and refinancing structure; no unresolved adverse claims identified within scope, final professional approvals required (E02). Specific owner, vehicle and final instruments not detailed in summary. |
-| Transaction | Proposed asset-backed refinancing for specialist assessment, not a public offer (case header, E05). |
-| Capital requirement/sources | ₦300m proposed requirement: ₦230m proposed external funding + ₦70m documented sponsor contribution; no commitments (E05). |
-| Operating record | Annual gross rent ₦108m, expenses ₦36m, NOI ₦72m; signed matching operating/bank reconciliation (E04). |
-| Asset valuation | ₦900m signed independent valuation, dated within case period (E03). |
+| Asset type and stage | Existing operational 12-unit rental building, operational since 2022 (case header, E01). |
+| Location | Fictional city in a stated emerging-market jurisdiction (case header); precise jurisdiction name, site/address not supplied. The case is fictional. |
+| Originator and operator | Identity not stated; manager agreement and three years' operating reports (E01); two references and signed prior completion records (E09). |
+| Ownership and transaction structure | Independent counsel has reviewed title/legal ownership records and transfer/refinancing structure; no unresolved adverse title claims identified within scope (E02). Specific legal vehicle, named owner, transaction instruments and precise ownership details not supplied in summary. Final professional approvals outstanding. |
+| Proposed transaction | Preparation for specialist assessment of asset-backed refinancing; not a public offer (case header, E05). |
+| Capital requirement and sources | ₦300m proposed refinancing; ₦230m proposed external capital and ₦70m documented sponsor contribution (E05). No capital commitments stated. |
+| Records of commercial performance | Annual gross rent ₦108m; annual operating expenses ₦36m; annual NOI ₦72m; reconciled bank and operating records signed by reviewer (E04). |
+| Valuation | Independent signed valuation ₦900m, dated within the case period (E03); not a guaranteed sale price. |
+| Operational and governance framework | Manager agreement, inspections, current insurance evidence, maintenance reserves, independent review function, authority limits and reporting, debt-service and maturity administration documented (E01, E06, E07, E10). |
 
-## Evidence index
+### Evidence index
 
-The case describes synthetic documents rather than supplying underlying records for authentication. “Documented” means supported in the summary; independent specialist reports and signed reviews have stronger stated provenance within scope, not authentication by this assessor.
+The synthetic case supplies descriptions of documents, not underlying records for separate authentication. Evidence status refers to support in those descriptions; independently authored or reviewer-signed records are stronger in scope than unsupported sponsor representations, but no document was independently authenticated by this assessment.
 
-| ID | Supplied evidence and scope |
+| Source ID | Supplied content and verification scope |
 |---|---|
-| E01 | Asset/operator dossier; operational since 2022, manager agreement, three years' operating reports. |
-| E02 | Independent counsel summary: reviewed title/ownership, transfer/refinancing structure and regulatory route; no unresolved adverse claims within scope; final professional approvals required. |
-| E03 | Signed independent ₦900m valuation in case period; detailed methodology, date and conditions not stated. |
-| E04 | Annual operating statement with matching bank reconciliation and signed reviewer record. No future-performance evidence. |
-| E05 | Proposed requirement and funding sources; terms/assumptions illustrative, no commitments or guaranteed returns. |
-| E06 | Named independent review function, documented authority limits, conflict policy, release evidence, exceptions, audit/reporting, signed governance approvals. Effectiveness testing/actual release history not stated. |
-| E07 | Inspection checklist, current insurance evidence, maintenance reserves and reporting cadence. Adequacy not assessed here. |
-| E08 | Qualified fictional local counsel compliance memo determines applicable authorisation steps; no unresolved material pre-review legal issues; transaction not approved; final checks remain. |
-| E09 | Two originator references and signed prior completion records; supports track record documentation. |
-| E10 | Repayment dates, scenario assumptions, collection/reconciliation and review responsibilities recorded; not proof of future performance. |
+| E01 | Asset/operator dossier: operation since 2022, manager agreement and three years of operating reports. Supports existence of documented operating record, not verification of all underlying performance. |
+| E02 | Independent counsel summary of reviewed title/legal ownership records, no unresolved adverse claims within scope; reviewed transfer/refinancing structure and regulatory route; final professional approvals outstanding. Counsel's scoped conclusion, not a new title certification. |
+| E03 | Independent signed valuation of ₦900m dated within case period. Valuation method, detailed dates, basis and qualifications not stated in summary. |
+| E04 | Annual operating statement and matching bank reconciliation, signed by reviewer; supports stated annual figures, not prediction of future income. Reviewer independence isn't stated. |
+| E05 | Proposed ₦300m refinancing, ₦230m external capital and ₦70m documented sponsor contribution; illustrative terms and assumptions recorded; no funding commitments or guaranteed returns established. |
+| E06 | Risk/governance pack: named independent review function, authority limits, conflict policy, release evidence, exception workflow, audit/reporting procedures and signed governance approvals. Supports documented design and approval; past operating effectiveness and actual release history not stated. |
+| E07 | Inspection checklist, current insurance evidence, maintenance reserves and reporting cadence documented. Scope/coverage, reserve adequacy and actual recent inspection results are not described. |
+| E08 | Qualified fictional local counsel's compliance memo on applicable authorisation steps; no unresolved material pre-review legal issues; actual transaction not approved; final checks remain. This is the only supplied basis for the applicable legal pathway. |
+| E09 | Two originator references and signed prior completion records. Supports documented track record; underlying records and independent reference confirmations not separately reviewed here. |
+| E10 | Debt-service and maturity administration schedule: repayment dates, scenario assumptions, collection and reconciliation procedures and review responsibilities documented; not proof of future performance. |
 
-## Six-dimension evidence matrix
+## 3. Six-dimension evidence matrix
 
-| Dimension | Status | Finding and verification scope |
+| Dimension | Evidence status | Finding and verification scope |
 |---|---|---|
-| Ownership/legal | Documented | Scoped independent counsel conclusion: no unresolved adverse claims in title/ownership review; transfer/refinancing structure reviewed, final approvals remain (E02). No separate title certification here. |
-| Originator capability | Documented | Two references, signed prior completion records and current operation/manager records (E09, E01); not independently rechecked. |
-| Financial/commercial | Documented | Signed independent valuation; annual operating figures arithmetically match stated NOI; operating/bank matching reconciliation signed (E03, E04). Valuation and future income not guaranteed. |
-| Financial/commercial | Partially supported | Planned funding matches proposed requirement; sponsor contribution documented but funding commitments/availability not established; terms illustrative (E05). |
-| Technical/operational | Documented | Manager agreement, operating reports, inspection checklist, current insurance evidence, maintenance reserves and reporting cadence (E01, E07). Specialist verification of condition and adequacy remains. |
-| Regulatory/compliance | Documented | Qualified counsel reviewed route and applicable authorisation steps, with no unresolved material pre-review issues; final checks and approvals remain (E02, E08). No independent legal determination or inferred requirements. |
-| Governance/reporting | Documented | Signed governance approvals, identified independent reviewer, authority and conflict framework, release/exception, audit and reporting procedures (E06); practical control effectiveness not tested. |
-| Governance/reporting | Documented | Repayment dates, scenario assumptions, collection/reconciliation and review responsibilities documented (E10); no guaranteed payments. |
-| Technical/operational | Not applicable | Construction milestone deployment is not the primary applicable workflow; existing rental/refinancing requires release, income, repayment and maturity controls (E01, E05, E06, E10). |
+| Ownership/legal | Documented | Independent counsel reports review of title/ownership records and no unresolved adverse claims within scope, with transfer/refinancing structure reviewed (E02). This is a scoped professional statement; title is not newly verified or certified by this assessment. Final counsel approval remains a transaction gate. |
+| Originator capability | Documented | Signed prior completion records and two references (E09); existing operation, manager agreement and operating reports (E01). Documents support an evidenced record; references and performance are not independently rechecked here. |
+| Financial/commercial | Documented | Signed independent ₦900m valuation (E03); annual rent, expenses and NOI reconcile arithmetically and case states that bank reconciliation matches and is reviewer-signed (E04). No valuation appreciation or future income is assumed. |
+| Financial/commercial | Partially supported | Proposed ₦300m requirement equals proposed ₦230m external capital plus documented ₦70m sponsor contribution (E05). The plan is documented but external commitments and actual availability of funds are not established. Illustrative terms are not final financing obligations. |
+| Technical/operational | Documented | Operational record and manager agreement (E01); inspection arrangements, current insurance evidence, reserve and reporting cadence (E07). Specialist confirmation of condition and adequacy remains needed; past or future physical performance is not certified. |
+| Regulatory/compliance | Documented | Counsel reviewed relevant route (E02), and the compliance memo determines applicable authorisation steps and no unresolved material pre-review legal issues (E08). Final transaction-specific checks and approvals remain; no law or additional specific requirement inferred. |
+| Governance/reporting | Documented | Independent review function, authority limits, conflicts, release evidence, exceptions and audit/reporting procedures with signed approvals (E06). Documentation supports existence of framework, not testing of implementation in practice. |
+| Governance/reporting | Documented | Repayment dates, scenario assumptions, collection/reconciliation procedure and review responsibilities recorded (E10). Future collections or repayment capacity not established. |
+| Technical/operational | Not applicable | Construction milestone deployment as a primary control is not applicable to the existing rental/refinancing asset; income, refinance release, debt-service and maturity workflows are relevant (E01, E05, E06, E10). |
 
-No comparable contradictory claims established.
+No comparable contradictory claims are identified within the supplied summaries. Verification scope does not extend beyond those summaries.
 
-## Financial reconciliation
+## 4. Financial reconciliation
 
-All amounts stated in Nigerian naira, normalized to ₦ millions. E04 has a single annual operating period (exact accounting year/basis not supplied); E03 valuation within case period (exact date not supplied); E05 figures are aggregate refinancing amounts rather than annual operating amounts. No currency conversion or assumed discount rate.
+All monetary amounts are stated in Nigerian naira and shown in ₦ millions; no conversion used. E04's operating figures are annual for the same operating statement; the specific accounting year/basis is not supplied. E03 valuation is dated within the case period but exact date not provided. E05 financing figures are the aggregate proposed refinancing requirement/sources, not annual operating amounts. Terms, closing dates and timing of funding are not specified here.
 
-| Operating input | ₦m/year | Source/status |
+### Operating reconciliation
+
+| Item | ₦m per year | Evidence |
 |---|---:|---|
-| Gross rent | 108 | E04 |
-| Operating expenses | 36 | E04 |
+| Gross rent | 108 | E04, signed annual operating/bank reconciliation |
+| Operating expenses | 36 | E04, same annual statement |
 | Calculated NOI | 72 | 108 − 36 = 72 |
 | Stated NOI | 72 | E04 |
 
-The calculated and reported NOI match, and E04 states matching operating/bank records with reviewer signature. NOI is not necessarily cash available for debt service/distribution or evidence of future collections.
+The calculation matches the stated NOI with no arithmetic difference. The case also reports that operating and bank reconciliation records match and are reviewer-signed (E04). This supports record coherence, not guaranteed future collections or repayment ability. NOI is not a debt-service cash flow or distributable return without further reconciliation and financing details.
 
-| Funding input | ₦m | Source/status |
+### Proposed refinancing reconciliation
+
+| Item | ₦m | Evidence/status |
 |---|---:|---|
-| Proposed refinancing requirement | 300 | E05 |
-| External capital | 230 | E05, proposed, not committed |
-| Sponsor contribution | 70 | E05, documented, specific availability/commitment not established |
-| Planned sources | 300 | 230 + 70 |
-| Requirement less planned sources | 0 | 300 − 300 |
+| Capital requirement | 300 | Proposed refinancing (E05). |
+| External source | 230 | Proposed; commitments and available funds not established (E05). |
+| Sponsor source | 70 | Documented sponsor contribution (E05); case does not establish actual availability at closing or commitment. |
+| Total planned sources | 300 | 230 + 70 = 300 |
+| Difference, requirement less planned sources | 0 | 300 − 300 = 0, on stated figures only |
 
-There is **no arithmetic funding gap on stated planned sources**, conditional on availability, timing and consistency with financing uses. There is no evidenced commitment for ₦230m of external capital; even if the sponsor's documented ₦70m is available, ₦230m must still be confirmed. The record establishes no verified available closing funding amount (not proof actual funding is zero).
+There is no identified arithmetic funding shortfall **on the proposed sources as stated**, conditional on their availability, timing and consistency with the stated cost/requirement. At least the ₦230m external tranche has no evidenced commitment; even if the documented ₦70m sponsor contribution is available, ₦230m would still require sourcing/confirmation. The summary supplies no verified amount of funds actually available for closing. This is not evidence that committed capital is zero, or that the refinancing is fully funded.
 
-E03's ₦900m valuation is a point estimate, not assured sale proceeds or available funding. E05 and E10 document illustrative terms and repayment/scenario assumptions, but the summary does not specify final debt principal, security/ranking, debt-service amounts, rates or financing cash flows. Actual leverage, debt-service or maturity coverage and investment returns cannot be calculated reliably. No projection, inferred benchmark or performance guarantee supplied.
+The ₦900m independent valuation (E03) is a documented point estimate; it is not cash available for deployment or assured collateral recovery. The stated ₦300m aggregate requirement represents approximately 33.3% of the stated valuation (300 ÷ 900 × 100), as an illustrative comparison of two point amounts only, assuming the same asset and comparable basis. It is not a verified loan-to-value ratio: final debt principal, security structure, existing liabilities, ranking, valuation assumptions and timing are not specified. No underwriting inference is drawn from this comparison.
 
-## Capital deployment/control assessment — rental/refinancing asset
+The case documents illustrative terms/assumptions and a repayment and maturity administration schedule (E05, E10). The supplied summaries do not specify actual debt-service amounts, interest rates, final principal or related financing cash flows; debt-service coverage, maturity coverage and projected returns cannot be calculated or validated. No future income, market benchmark or return is invented.
 
-| Component | Status and scope |
-|---|---|
-| Refinancing release | Documented approved design: authority limits and release evidence (E06); final professional checks required (E02/E08). Exact thresholds and actual release history not stated. |
-| Reviewer independence | Named independent review function and approved conflict policy/authority limits (E06); actual independence/authority in use to be checked. |
-| Income collection/reconciliation | Documented E10 procedure and review responsibilities; E04 provides matching reviewer-signed annual operating/bank reconciliation. No guarantee every period reconciles. |
-| Debt service/repayment/maturity | Documented proposed administration: repayment dates and scenario assumptions (E10); terms illustrative (E05). Actual performance/adequacy unverified. |
-| Asset monitoring | Inspection checklist, current insurance evidence, maintenance reserves and reporting cadence documented (E07); actual condition and reserve/coverage adequacy require checking. |
-| Thresholds and escalation | Documented authority/limits, conflicts, exceptions and evidence procedures (E06); specific thresholds and implementation tests not in summary. |
-| Audit/reporting | Documented approved procedures (E06), operating reports (E01), signed reconciliation (E04), cadence (E07); broader audit history and actual exception logs not supplied. |
+## 5. Capital deployment/control assessment — existing rental asset
 
-Controls have documented design and some evidence of operating-record administration, not independent effectiveness testing. No release is authorized.
+The relevant workflow is refinancing release, rental income collection and reconciliation, payment administration, repayment and maturity, and ongoing asset reporting; construction milestones are not the primary control mechanism.
 
-## Risk register
+| Control component | State based on case | Evidence and verification scope |
+|---|---|---|
+| Refinancing release and evidence requirements | Documented and approved design | E06 records release evidence, authority limits and governance approvals; E02/E08 require final professional reviews before any transaction. Specific thresholds, release test results and actual disbursement history not described. |
+| Independent review and authority | Documented and signed governance framework | E06 identifies named independent review function, authority limits, conflict policy and signed governance approvals. Independence in operation and individual authorities to be verified by specialists. |
+| Income collection and reconciliation | Documented procedure plus evidenced matching reconciliation | E10 collection/reconciliation process and review responsibilities; E04 matching reviewer-signed annual operating/bank reconciliation. This supports administrative control and reconciled record, not proof that all periods or future collections will match. |
+| Debt service, repayment and maturity | Documented proposed administration | E10 documents dates, scenario assumptions and responsible review functions. E05 financing terms illustrative. Final amounts and operational effectiveness require verification against final arrangements; future repayment not assured. |
+| Asset monitoring and insurance | Documented | E07 inspection checklist, current insurance evidence, maintenance reserves and reporting cadence. Specialists must check current condition and insurance/reserve adequacy. |
+| Release limits, exceptions and escalation | Documented | E06 documents authority limits, release evidence, conflicts and exception workflow. Specific limits and operational tests not supplied in case summary. |
+| Reporting and audit | Documented procedure; limited reconciliation evidence | E06 provides approved audit/reporting procedures; E01 operating reports, E04 signed reconciliation and E07 reporting cadence. Actual audit history beyond records described, exception logs and implementation testing not provided. |
 
-No critical blocker identified for this limited pre-review stage. Severity considers the present stage; failure of a mandatory final transaction gate can change severity. Evidence status is distinct.
+The record contains materially evidenced control design and certain evidence of operating-record administration, unlike an unsupported proposed framework. It does not establish successful deployment controls in practice, and the assessment grants no authority for release.
 
-| ID | Root finding | Severity and rationale | Evidence/source | Impact |
+## 6. Source-linked risk register
+
+Severity indicates readiness impact and consequence; evidence confidence is recorded separately. No critical pre-review blockers are identified in the scoped case evidence. Outstanding work is preserved, including material future transaction gates. These risks do not independently block referral to qualified specialists on the supplied record.
+
+| ID | Finding | Severity and rationale | Evidence status/source | Impact |
 |---|---|---|---|---|
-| R01 | External funding proposed, sponsor availability and final debt/cash-flow adequacy need verification | Moderate — material future financing condition, no arithmetic gap or identified pre-review blocker; may become high if financing feasibility fails | Partially supported E05, E04, E10 | Funding or repayment capacity may be inadequate. |
-| R02 | Final professional/legal checks and approvals outstanding | Moderate at pre-review stage — no unresolved material pre-review legal issue identified; unresolved material legal issue or missing required clearance at transaction stage could be critical | Documented E02, E08 | Transaction not authorized or cleared. |
-| R03 | Valuation basis, asset condition and insurance/reserve adequacy require confirmation | Moderate — material but remediable verification, no specific adverse condition identified | Documented E03, E07; adequacy detail not supplied | Asset and collateral assumptions may change. |
-| R04 | Control implementation not tested | Moderate — approved control design and reconciled record support referral, but effectiveness validation remains | Documented E06, E04, E10; actual release/exception history not supplied | Authority, release or repayment/collection control failures may emerge. |
-| R05 | Underlying capability/manager evidence needs review | Low — signed records/references provided, ordinary specialist confirmation outstanding | Documented E01, E09 | Reliance on experience and service obligations may need adjustment. |
+| R01 | External funding is only proposed; sponsor funds must be confirmed available; final financing economics and cash-flow adequacy not established | **Moderate** — material financing and implementation condition for specialist review, not an unreconciled arithmetic gap or pre-review blocker; may become high if commitments or feasibility fail | Partially supported E05, E04, E10 | Closing funding may be incomplete and ability to service or repay obligations remains unverified. |
+| R02 | Final legal/professional and regulatory steps remain mandatory transaction gates under supplied counsel statements | **Moderate** for this pre-review stage — scoped independent review identifies no unresolved material pre-review issue; non-completion at transaction stage, or newly discovered substantive issue, could be critical | Documented E02, E08; final approvals/checks not supplied | No actual transaction can be treated as cleared or approved. |
+| R03 | Current valuation basis and physical/insurance/reserve adequacy require specialist confirmation | **Moderate** — material but remediable verification of asset assumptions, not identified adverse condition | Documented E03, E07; detail and adequacy assessment not supplied | Value, condition and continuity assumptions may change with specialist review. |
+| R04 | Implementation of governance and administration controls not tested by this assessor | **Moderate** — approved design and reconciled record support further review, but actual controls and audit trail require validation before any release | Documented E06, E04, E10; operating-effectiveness evidence and actual release/exception history not supplied | Failures in authority, release, collection or exception handling may go undetected without testing. |
+| R05 | Underlying manager arrangements and track record evidence need validation and scope clarification | **Low** — records and references are documented; no specific adverse capability finding, ordinary specialist confirmation outstanding | Documented E01, E09; separate follow-up verification not supplied | Reliance on experience and service obligations may need adjustment if specialist checks raise issues. |
 
-## Missing evidence and prioritized remediation
+## 7. Missing evidence and prioritized actions
 
-Timing is suggested relative to specialist referral, not a known timeline. P0 flags the final legal transaction gate, not a current blocker to specialist referral.
+Referral to specialists can proceed on this record. Suggested roles/timing are recommendations, not guaranteed timelines. The actions are conditions of further review or eventual transaction preparation; none directs capital movement.
 
-| Priority/risk | Suggested responsible role | Evidence/action required | Dependency | Suggested timing |
+| Priority | Responsible role (suggested) | Required evidence or action | Dependency | Suggested timing |
 |---|---|---|---|---|
-| P0 R02 | Qualified local property/transaction/regulatory counsel | Review underlying title/ownership and structure, confirm applicability/scope of authorisation steps, track final conditions and obtain final written professional clearance | E02/E08, full party and transaction records | Initiate at review; close before any transaction |
-| P1 R01 | Sponsor, finance lead, independent finance/credit specialist | Verify sponsor availability, external commitments and uses schedule; final financing and debt-service/maturity cash flows and scenario review | E04/E05/E10 and counsel structure | Initiate 1–2 weeks after referral; before financing/release |
-| P1 R03 | Independent valuer, technical/insurance specialist | Underlying signed valuation basis/date/assumptions, actual inspection and condition records, insurance and reserve adequacy review | E03/E07 and asset access | At referral; before reliance on asset assumptions |
-| P1 R04 | Independent governance/control reviewer | Test authority and independence, release evidence/thresholds, exceptions/audit records, reconcile collection and finalized repayment responsibilities | E06/E04/E10, R01/R02 final financing/legal gates | At specialist review; before any release |
-| P2 R05 | Independent operator/due-diligence reviewer | Review underlying manager agreement, complete operating records, signed track record and references | E01/E09 and access | During review |
+| P0 — R02 | Qualified local property, transaction and regulatory counsel | Provide underlying title/ownership, structure, review scope and compliance records for specialist checks; identify and track applicable final authorisation/pre-closing requirements; provide final written professional clearance when appropriate | E02/E08, full transaction documents and parties/structure | Initiate at specialist review; mandatory completion before any transaction |
+| P1 — R01 | Sponsor, financing lead and independent financial/credit specialist | Documentary commitment and availability evidence for external and sponsor tranches, final debt/financing structure, complete dated funding and uses schedule, repayment and maturity cash flows and sensitivity review | E04/E05/E10, valuation and counsel structure | Start within 1–2 weeks of referral; finalize before financing commitment/release |
+| P1 — R03 | Independent valuer, property technical inspector and insurance/reserve specialist | Full signed valuation with date, methodology, basis and qualifications; confirm asset condition, actual inspections, insurance scope and reserve adequacy | E03/E07, asset access and operating record E01 | Request at referral; verify before reliance on valuation/condition assumptions |
+| P1 — R04 | Independent governance/finance reviewer | Test authority and independence, evidence and limits per release, exception handling, audit records and controls in practice; validate operating reconciliations and final debt-service administration/responsibilities | E06/E04/E10; final financing details and legal gates R01/R02 | At specialist review; establish effectiveness and approvals before any release |
+| P2 — R05 | Independent operator/asset due-diligence reviewer | Review underlying manager agreement, complete operating reports, signed completion records and references; confirm responsibilities and capacity | E01/E09 and access to records/references | During specialist review |
 
-Details absent from the summary are requested for confirmation, not presumed absent from underlying documents. Confirm precise site, jurisdiction and party identities within specialist mandates.
+Unsupported details (not supplied in case summaries) are requested for verification rather than assumed missing from the underlying pack. Specialists should also confirm proper identity, exact site/jurisdiction and parties within their documented mandates.
 
-## Human review and guardrails
+## 8. Human review and guardrails
 
-Qualified local counsel must confirm the precise requirements and final approvals described in E02/E08; no law beyond that synthetic evidence is inferred. Independent finance, valuation, physical asset/insurance and governance specialists should verify the underlying material and operational effectiveness. Record adverse findings with source IDs and revisit readiness if new blockers emerge. “Ready for further specialist review” permits only documentation referral, not transaction approval, title certification, investment recommendation, fundraising, guaranteed return or capital release.
+Local counsel must confirm the precise requirements and completion of the steps described in E02/E08 before any actual transaction. This review relies on qualified fictional counsel's scoped determinations in the supplied evidence; no additional laws or regulatory conclusions are inferred. Specialist finance/credit, valuation, property/insurance and governance reviewers must investigate the outstanding evidence and evaluate the final documents, assumptions and control effectiveness. All material adverse findings should be source-linked and prompt reassessment of readiness when needed.
 
-Initial assessment; no revision change log applies.
+“Ready for further specialist review” permits only referral of the documentation for qualified assessment. It is neither a declaration of legal or regulatory compliance at closing nor confirmation of title, loan eligibility, investment merit, repayment certainty, guaranteed returns or authorization to approve, solicit, commit or release capital.
+
+No revision change log applies; this is an initial assessment.
