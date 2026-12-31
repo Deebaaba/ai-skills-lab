@@ -2,7 +2,7 @@
 
 **Applied AI for real-world problems**
 
-A proposed portfolio by Oladimeji Obimakinde (Deebaaba), showcasing reusable AI workflows for evidence review, asset administration, infrastructure and business operations. The workflows use explicit inputs, decision rules, traceable outputs, evaluation criteria and human oversight.
+A public portfolio by Oladimeji Obimakinde (Deebaaba), showcasing reusable AI workflows for evidence review, asset administration, infrastructure and business operations. The workflows use explicit inputs, decision rules, traceable outputs, evaluation criteria and human oversight.
 
 ## First release: RWA Readiness Assessment
 
@@ -27,8 +27,12 @@ This repository is a demonstration of a workflow design, not an investment platf
 
 ## Release status
 
-Candidate v1.0; tested on a small synthetic suite. See the test record for the exact evaluation method, outcomes and remaining limitations. The repository has not been published as part of these tests.
+**Candidate v1.0 — initial synthetic evaluation completed.** Published December 31, 2026.
+
+The suite contains four fictional cases and six generated assessment reports. All 29 predefined rubric criterion instances passed, and the three baseline runs agreed on the readiness decision, conditional funding gap, and material blockers. The examples are preserved for inspection and reproducibility.
+
+This is a small AI-scored behavioral evaluation, not independent human or production validation. See the test record for the methodology, variation between runs, and remaining limitations.
 
 ## Licensing
 
-No open-source license has been selected for this candidate. The author should select a license and review the contents before any public publication. No rights are granted by implication.
+No open-source license has been selected for this candidate. Public visibility does not constitute an open-source license. No additional rights are granted by implication.
